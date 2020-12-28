@@ -1,5 +1,3 @@
-# Option
-
 > 🎈 **Fun Fact** - options are mostly inspired by monads used in functional programming, you can read more about them on [Wikipedia](https://en.wikipedia.org/wiki/Monad_(functional_programming))
 
 Options allows you to keep data under generic abstract layer that will make usage of such data more safe. There are no need to check whenever value is empty (`undefined` or `null`) and use your data like you need without additional checking
